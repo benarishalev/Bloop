@@ -1,0 +1,88 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: ui-rounded, "Arial Rounded MT Bold", "Century Gothic", "Segoe UI", Verdana, sans-serif;
+    background: linear-gradient(135deg, rgb(5, 106, 160), rgb(128, 128, 128));
+}
+
+
+.info-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 28px 14px 0px;
+    border-radius: 16px;
+    position: relative;
+    min-height: 400px;
+    justify-content: center;
+    box-shadow: 0 0 40px rgba(0, 0, 0, 0.4);
+    user-select: none;
+    background-color: white;
+}
+
+
+.info-field {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 30px;
+}
+.info-field input {
+    font-size: 150%;
+    background-color: transparent;
+    border-width: 0px;
+    border-radius: 5px;
+    border-style: solid;
+    color: black;
+    box-shadow: none;
+    outline: none;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    font-family: inherit;
+    transition: 0.2s ease;
+}
+.info-field input:focus {
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.8);
+}
+
+
+.login-button button {
+    background: linear-gradient(180deg, rgb(96, 165, 250), rgb(60, 160, 255));
+    border: 0px;
+    color: black;
+    border-radius: 10px;
+    font-size: 200%;
+    min-width: 300px;
+    margin-top: 25%;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    font-family: inherit;
+    transition: 0.2s ease;
+    
+}
+.login-button button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+}
+.login-button button:active {
+    transform: scale(0.95);
+}
+
+
+
+.info-box a {
+    color: rgb(60, 160, 255);
+    display: inline-block;
+    transition: transform 0.2s ease;
+}
+.info-box a:hover {
+    transform: scale(0.95);
+}
+.info-box h1 {
+    color: rgb(60, 160, 255);
+}
+
+@view-transition {
+    navigation: auto;
+}
