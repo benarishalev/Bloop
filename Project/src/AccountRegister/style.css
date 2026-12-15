@@ -28,6 +28,15 @@ body {
     display: flex;
     flex-direction: column;
     margin-bottom: 30px;
+    gap: 16px;
+}
+.info-field img {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    left: 20px;
+    transform: translateY(25%);
+    pointer-events: none;
 }
 .info-field input {
     font-size: 150%;
@@ -38,19 +47,20 @@ body {
     color: black;
     box-shadow: none;
     outline: none;
-    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
     font-family: inherit;
     transition: 0.2s ease;
+    padding-left: 30px;
 }
 .info-field input:focus {
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.8);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
 }
 
 
 .login-button button {
     background: linear-gradient(180deg, rgb(96, 165, 250), rgb(60, 160, 255));
     border: 0px;
-    color: black;
+    color: white;
     border-radius: 10px;
     font-size: 200%;
     min-width: 300px;
@@ -61,7 +71,6 @@ body {
     
 }
 .login-button button:hover {
-    transform: translateY(-3px);
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
     cursor: pointer;
 }
