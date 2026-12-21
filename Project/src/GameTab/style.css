@@ -7,100 +7,71 @@ body {
 }
 
 body {
-    margin: 0;
-    min-height: 100vh;
     font-family: ui-rounded, "Arial Rounded MT Bold", "Century Gothic", "Segoe UI", Verdana, sans-serif;
     background: linear-gradient(135deg, rgb(5, 106, 160), rgb(128, 128, 128));
 }
 
-.game-grid {
+h1 {
+    font-family: inherit;
+    margin: 0;
+}
+
+
+
+
+
+.game {
     display: flex;
-    flex-wrap: wrap;
-    align-items: flex-start;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 50px;
+}
+.details {
+    display: flex;
     justify-content: center;
-    gap: 30px;
-    margin-top: 30px;
-    padding-inline: 50px;
+    width: calc(100vw / 2);
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    gap: 10px;
+    padding-block: 10px;
+}
+.game-canvas {
+    display: block;
+    background-color: black;
+    border-radius: 10px;
+    width: calc(100vw / 2);
+    height: calc(100vh / 2);
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+
+.like-button {
+    display: inline-flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+
+    background-color: transparent;
+    border: 0;
+    border-radius: 10px;
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
+    cursor: pointer;
+    box-shadow: 0 0 20px rgb(0, 0, 0, 0.3);
+
     user-select: none;
 }
-
-.card {
-    position: relative;
-    display: inline-flex;
-    align-items: center;
-    flex-direction: column;
-    gap: 0px;
-    
-    
-    border: 2px solid white;
-    box-sizing: border-box;
-    border-radius: 10px;
-    overflow: hidden;
-    box-shadow: 0 0 30px rgb(0, 0, 0, 0.5);
-
-    transition: transform 0.2s ease;
-}
-.card img {
+.like-button img {
     position: relative;
     
-    width: 200px;
-    height: 200px;
+    width: 32px;
+    height: auto;
+    object-fit: contain;
 }
 
-.card:hover {
-    transform: scale(1.1);
+.like-button:hover {
+    box-shadow: 0 0 20px rgb(0, 0, 0, 0.5);
 }
-
-
-
-
-
-
-
-.top-bar {
-    display: flex;
-    min-height: 50px;
-    margin: 10px 20px;
-    border: transparent;
-    box-shadow: 0 0 40px rgb(0, 0, 0, 0.4);
-    justify-content: center;
-    align-items: center;
-    border-radius: 16px;
-    background-color: white;
-}
-.search-bar {
-    position: relative;
-    display: inline-flex;
-    align-items: center;
-    transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
-            box-shadow 0.3s cubic-bezier(0.22, 1, 0.36, 1);
-    border-radius: 20px;
-    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
-    background: linear-gradient(135deg, rgb(255, 255, 255), rgba(255, 255, 255, 0.5));
-}
-.search-bar img {
-    position: absolute;
-    width: 20px;
-    height: 20px;
-    left: 10px;
-    pointer-events: none;
-}
-.search-bar input {
-    width: 600px;
-    font-family: inherit;
-    font-size: 25px;
-    border: transparent;
-    outline: none;
-    background-color: transparent;
-    padding-left: 40px;
-    padding-top: 8px 12px;
-}
-
-.search-bar:hover {
-    transform: scale(1.05);
-    box-shadow: 0 0 40px rgb(0, 0, 0, 0.7);
-}
-.search-bar:focus-within {
-    transform: scale(1.1);
-    box-shadow: 0 0 40px rgb(0, 0, 0, 1);
+.like-button:active {
+    transform: scale(0.95);
 }
