@@ -2,7 +2,7 @@ body {
     margin: 0;
     min-height: 100vh;
     font-family: ui-rounded, "Arial Rounded MT Bold", "Century Gothic", "Segoe UI", Verdana, sans-serif;
-    background: linear-gradient(135deg, rgb(5, 106, 160), rgb(255, 255, 255));
+    background: linear-gradient(135deg, rgb(5, 106, 160), rgb(128, 128, 128));
 }
 
 .game-grid {
@@ -48,18 +48,24 @@ body {
 
 .top-bar {
     display: flex;
-    min-height: 70px;
+    min-height: 50px;
+    margin: 10px 20px;
     border: transparent;
     box-shadow: 0 0 40px rgb(0, 0, 0, 0.4);
     justify-content: center;
     align-items: center;
-    background: linear-gradient(135deg, rgb(255, 255, 255), rgb(255, 255, 255, 0.5));
+    border-radius: 16px;
+    background-color: white;
 }
 .search-bar {
     position: relative;
     display: inline-flex;
     align-items: center;
-    transition: transform 0.2s ease;
+    transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+            box-shadow 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    background: linear-gradient(135deg, rgb(255, 255, 255), rgba(255, 255, 255, 0.5));
 }
 .search-bar img {
     position: absolute;
@@ -71,18 +77,19 @@ body {
 .search-bar input {
     width: 600px;
     font-family: inherit;
-    font-size: 35px;
+    font-size: 25px;
     border: transparent;
     outline: none;
-    background: linear-gradient(135deg, rgb(255, 255, 255), rgb(0, 0, 0, 0.1));
-    border-radius: 20px;
+    background-color: transparent;
     padding-left: 40px;
-    box-shadow: 0 0 5px rgb(0, 0, 0, 0.5);
+    padding-top: 8px 12px;
 }
 
 .search-bar:hover {
     transform: scale(1.05);
+    box-shadow: 0 0 40px rgb(0, 0, 0, 0.7);
 }
 .search-bar:focus-within {
     transform: scale(1.1);
+    box-shadow: 0 0 40px rgb(0, 0, 0, 1);
 }

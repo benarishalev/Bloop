@@ -90,6 +90,7 @@ body {
 }
 .info-box h1 {
     color: rgb(60, 160, 255);
+    transform: scale(2);
 }
 
 @view-transition {
