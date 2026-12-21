@@ -12,7 +12,7 @@ async function loadGame() {
     let game = null;
 
     try {
-        const response = await fetch("./assets/games.json");
+        const response = await fetch("../games.json");
         if (!response.ok) {
             throw new Error("Failed to load games.json (${response.status})");
         }

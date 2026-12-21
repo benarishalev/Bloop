@@ -18,8 +18,6 @@ h1 {
 
 
 
-
-
 .game {
     display: flex;
     flex-direction: column;
@@ -60,6 +58,7 @@ h1 {
     box-shadow: 0 0 20px rgb(0, 0, 0, 0.3);
 
     user-select: none;
+    font-family: inherit;
 }
 .like-button img {
     position: relative;
