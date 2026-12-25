@@ -4,6 +4,11 @@
         "title": "A game About Cars",
         "description": "Still A game About Cars",
         "likeCount": 103,
-        "dislikeCount": 12
+        "dislikeCount": 12,
+        "comments": [
+            {"user_id": 0, "stars": 1, "comment": "Bad Game!"},
+            {"user_id": 1, "stars": 4, "comment": "This is Amazing!!"},
+            {"user_id": 0, "stars": 3, "comment": "I dont think this game is that good, i have played so many games and this is avg!"}
+        ]
     }
 ]
