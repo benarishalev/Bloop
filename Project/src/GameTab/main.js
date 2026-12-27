@@ -36,12 +36,14 @@ async function loadGame() {
 
 async function setGame(game) {
     const gameTitle = document.getElementById("game-title");
-    const gameDescription = document.getElementById("game-description");
+    const shortDescription = document.getElementById("short-description");
+    const description = document.getElementById("description");
     const likeCount = document.getElementById("like-count");
     const dislikeCount = document.getElementById("dislike-count");
 
     gameTitle.innerText = game.title;
-    gameDescription.innerText = game.description;
+    shortDescription.innerText = game.short_description;
+    description.innerText = game.description;
     likeCount.innerText = game.likeCount;
     dislikeCount.innerText = game.dislikeCount;
 
