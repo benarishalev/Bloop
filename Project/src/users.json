@@ -1,10 +1,18 @@
 [
     {
         "id": 0,
-        "name": "shalom"
+        "name": "shalom",
+        "bio": "My Name is shalom yesss!",
+        "likes": 123,
+        "followers": 12,
+        "plays": 2
     },
     {
         "id": 1,
-        "name": "Someone"
+        "name": "Someone",
+        "bio": "Something written in the bio :)",
+        "likes": 123,
+        "followers": 12,
+        "plays": 20
     }
 ]

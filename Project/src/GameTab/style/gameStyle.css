@@ -1,0 +1,80 @@
+
+.game {
+    grid-column: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 50px;
+    flex: 1;
+}
+
+.game-canvas {
+    display: block;
+    background-color: black;
+    border-radius: 10px;
+    width: 100%;
+    height: 50vh;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+
+
+
+.details {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    gap: 10px;
+    padding-block: 10px;
+}
+.description {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    gap: 10px;
+    margin-top: 10px;
+    scrollbar-width: none;
+}
+.description h2 {
+    padding-left: 10px;
+}
+
+
+
+
+.like-button {
+    display: inline-flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+
+    background-color: transparent;
+    border: 0;
+    border-radius: 10px;
+    transition: box-shadow 0.1s ease, transform 0.1s ease;
+    cursor: pointer;
+    box-shadow: 0 0 20px rgb(0, 0, 0, 0.3);
+
+    user-select: none;
+    font-family: inherit;
+}
+.like-button img {
+    position: relative;
+    
+    width: 32px;
+    height: auto;
+    object-fit: contain;
+}
+
+.like-button:hover {
+    box-shadow: 0 0 20px rgb(0, 0, 0, 0.5);
+}
+.like-button:active {
+    transform: scale(0.95);
+}

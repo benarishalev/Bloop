@@ -1,6 +1,7 @@
 
 let liked = null;
 let comments = null;
+let creator = null;
 
 async function loadGame() {
     const params = new URLSearchParams(window.location.search);
@@ -26,6 +27,8 @@ async function loadGame() {
             console.log("No Game Found!");
             return;
         }
+
+        creator = await getUser(game.creator_id);
     } catch (err) {
         console.error("Couldnt Load Game Data!");
     }
@@ -159,22 +162,28 @@ async function setComments(comments) {
 
 async function initPage() {
     const game = await loadGame();
-
     if (!game) {
         console.log("Failed To Load Game Properly!");
         return;
     }
-
     setGame(game);
 
-    comments = game.comments;
 
+
+    comments = game.comments;
     if (!comments) {
         console.log("Failed To Load Comments!");
         return;
     }
-
     setComments(comments);
+
+
+
+    if (!creator) {
+        console.log("Failed To Load Creator!");
+        return;
+    }
+    setCreator(creator);
 }
 
 function add_comment(user, stars_count, content) {

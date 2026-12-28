@@ -1,0 +1,136 @@
+
+
+
+.comment-section {
+    flex: 1;
+    overflow-y: auto;
+    grid-column: 3;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    flex-shrink: 0;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    gap: 10px;
+    padding-block: 10px;
+    margin-top: 50px;
+    height: 600px;
+
+    scrollbar-width: none;
+}
+
+.comment {
+    display: flex;
+    flex-direction: column;
+    padding-left: 20px;
+    background-color: rgba(0, 0, 0, 0.05);
+    border-radius: 10px;
+}
+
+
+
+
+.add-comment {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    grid-column: 3;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    padding-block: 20px;
+    margin-top: 50px;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.write-comment {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    align-items: flex-end;
+    padding-left: 30px;
+    gap: 10px;
+}
+
+.add-comment textarea {
+    field-sizing: content;
+    width: 80%;
+    resize: none;
+    border: 0px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+    border-radius: 5px;
+    outline: none;
+    padding: 10px;
+    font-family: inherit;
+}
+
+.add-comment button {
+    border: 0px;
+    background: linear-gradient(180deg, rgb(96, 165, 250), rgb(60, 160, 255));
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    color: white;
+    font-family: inherit;
+    min-width: 40px;
+    min-height: 40px;
+    border-radius: 10px;
+    transition: 0.2s ease;
+    user-select: none;
+}
+.add-comment button:hover {
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+}
+.add-comment button:active {
+    transform: scale(0.95);
+}
+
+
+
+.star-comment {
+    padding-left: 30px;
+}
+
+.star-comment img {
+    opacity: 0.35;
+    transition: 0.2s ease;
+}
+#star-selector img:hover {
+    opacity: 1;
+    transform: scale(1.2);
+}
+
+.star-comment img.active {
+    opacity: 0.95;
+    filter: none;
+    transform: scale(1.05);
+    src: "assets/filled-star.svg";
+}
+
+
+
+.user {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+}
+
+.stars {
+    display: flex;
+    flex-direction: row;
+    user-select: none;
+}
+
+.comment h2,
+.comment h3 {
+    margin: 0;
+}
+
+.stars img {
+    height: 25px;
+    width: 25px;
+}

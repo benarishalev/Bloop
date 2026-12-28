@@ -1,56 +1,91 @@
 <html>
     <head>
-        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="style/style.css">
+        <link rel="stylesheet" href="style/gameStyle.css">
+        <link rel="stylesheet" href="style/commentStyle.css">
+        <link rel="stylesheet" href="style/creatorStyle.css">
     </head>
 
     <body>
 
-        <div class="game">
-            <div class="details">
-                <h1 id="game-title"></h1>
-            </div>
+        <div class="game-container">
+            <section class="dev-info col">
+                <div class="creator-info">
+                    <h1 id="creator-name">Name</h1>
+                    <h3 id="creator-bio">bio</h3>
 
-            <canvas id="game-canvas" class="game-canvas"></canvas>
+                    <div class="creator-stats">
+                        <div class="creator-stat">
+                            <h2 id="creator-likes">123</h2>
+                            <img src="assets/like.svg">
+                        </div>
 
-            <div class="details">
-                <h1 id="short-description"></h1>
+                        <div class="creator-stat">
+                            <h2 id="creator-followers">23</h2>
+                            <img src="assets/follower.svg">
+                        </div>
 
-                <button class="like-button" id="like-button">
-                    <h1 id="like-count"></h1>
-                    <img src="assets/like.svg" id="like-image">
-                </button>
-                <button class="like-button" id="dislike-button">
-                    <h1 id="dislike-count"></h1>
-                    <img src="assets/like.svg" style="transform: rotate(180deg);" id="dislike-image">
-                </button>
-            </div>
+                        <div class="creator-stat">
+                            <h2 id="creator-plays">23</h2>
+                            <img src="assets/plays.svg">
+                        </div>
+                    </div>
 
-            <div class="description">
-                <h2 id="description"></h2>
-            </div>
-        </div>
-
-        <div class="comment-section" id="comment-section">
-            
-        </div>
-
-        <div class="add-comment" id="add-comment">
-            <div class="star-comment">
-                <div class="stars" id="star-selector">
-                    <img src="assets/star.svg">
-                    <img src="assets/star.svg">
-                    <img src="assets/star.svg">
-                    <img src="assets/star.svg">
-                    <img src="assets/star.svg">
+                    <button class="follow-button" id="follow-button"></button>
                 </div>
-            </div>
-            <div class="write-comment">
-                <textarea placeholder="Write a comment" rows="1" spellcheck="false" id="comment"></textarea>
-                <button id="send-button">Send</button>
-            </div>
+            </section>
+
+            <section class="game col">
+                <div class="details">
+                    <h1 id="game-title"></h1>
+                </div>
+
+                <canvas id="game-canvas" class="game-canvas"></canvas>
+
+                <div class="details">
+                    <h1 id="short-description"></h1>
+
+                    <button class="like-button" id="like-button">
+                        <h1 id="like-count"></h1>
+                        <img src="assets/like.svg" id="like-image">
+                    </button>
+                    <button class="like-button" id="dislike-button">
+                        <h1 id="dislike-count"></h1>
+                        <img src="assets/like.svg" style="transform: rotate(180deg);" id="dislike-image">
+                    </button>
+                </div>
+
+                <div class="description">
+                    <h2 id="description"></h2>
+                </div>
+            </section>
+
+
+            <section class="comments col">
+                <div class="comment-section" id="comment-section">
+            
+                </div>
+
+                <div class="add-comment" id="add-comment">
+                    <div class="star-comment">
+                        <div class="stars" id="star-selector">
+                            <img src="assets/star.svg">
+                            <img src="assets/star.svg">
+                            <img src="assets/star.svg">
+                            <img src="assets/star.svg">
+                            <img src="assets/star.svg">
+                        </div>
+                    </div>
+                    <div class="write-comment">
+                        <textarea placeholder="Write a comment" rows="1" spellcheck="false" id="comment"></textarea>
+                        <button id="send-button">Send</button>
+                    </div>
+                </div>
+            </section>
         </div>
         
-        <script src="main.js"></script>
-        <script src="comment.js"></script>
+        <script src="code/creator.js"></script>
+        <script src="code/main.js"></script>
+        <script src="code/comment.js"></script>
     </body>
 </html>

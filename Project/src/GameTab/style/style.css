@@ -1,0 +1,36 @@
+html,
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+}
+
+body {
+    align-items: start;
+    gap: 24px;
+    padding-inline: 24px;
+    font-family: ui-rounded, "Arial Rounded MT Bold", "Century Gothic", "Segoe UI", Verdana, sans-serif;
+    background: linear-gradient(135deg, rgb(5, 106, 160), rgb(128, 128, 128));
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+h1 {
+    font-family: inherit;
+    margin: 0;
+}
+
+
+.game-container {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr) minmax(0, 1fr);
+    gap: 10px;
+    padding-right: 20px;
+    align-items: start;
+    overflow-y: auto;
+}
+
+.col {
+    min-width: 0;
+    contain: layout style;
+}
