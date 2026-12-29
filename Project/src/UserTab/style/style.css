@@ -1,0 +1,13 @@
+html,
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+}
+
+body {
+    font-family: ui-rounded, "Arial Rounded MT Bold", "Century Gothic", "Segoe UI", Verdana, sans-serif;
+    background: linear-gradient(135deg, rgb(5, 106, 160), rgb(128, 128, 128));
+    background-attachment: fixed;
+    background-size: cover;
+}

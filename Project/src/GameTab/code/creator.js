@@ -1,16 +1,21 @@
 
 let followed = false;
+let creator_likes = 0;
+
+let creatorLikes = null;
 
 async function setCreator(creator) {
     const creatorName = document.getElementById("creator-name");
-    const creatorLikes = document.getElementById("creator-likes");
+    creatorLikes = document.getElementById("creator-likes");
     const creatorFollowers = document.getElementById("creator-followers");
     const creatorPlays = document.getElementById("creator-plays");
     const creatorBio = document.getElementById("creator-bio");
     const followButton = document.getElementById("follow-button");
 
+    loadLikes(creator.id);
+
     creatorName.innerHTML = creator.name;
-    creatorLikes.innerHTML = creator.likes;
+    creatorLikes.innerHTML = creator_likes;
     creatorFollowers.innerHTML = creator.followers;
     creatorPlays.innerHTML = creator.plays;
     creatorBio.innerHTML = creator.bio;
@@ -23,4 +28,18 @@ async function setCreator(creator) {
         creatorFollowers.innerHTML = creator.followers;
         followButton.classList.toggle("is-following", followed);
     });
+
+    creatorName.addEventListener("click", () => {
+        window.location.href = "../UserTab/main.html?id=" + creator.id;
+    });
+}
+
+
+function loadLikes(user_id) {
+    if (!games) console.log("Games not loaded!");
+    for (let game of games) {
+        if (game.creator_id == user_id) {
+            creator_likes += game.likeCount;
+        }
+    }
 }

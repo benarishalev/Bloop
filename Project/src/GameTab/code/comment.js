@@ -7,7 +7,6 @@ let user_id = sessionStorage.getItem("userId");
 if (!user_id) {
     user_id = -1;
 }
-console.log(user_id);
 
 const STAR_OFF_SRC = "assets/star.svg";
 const STAR_ON_SRC = "assets/filled-star.svg";

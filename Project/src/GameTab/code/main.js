@@ -3,6 +3,7 @@ let liked = null;
 
 let comments = null;
 let creator = null;
+let games = null;
 
 async function loadGame() {
     const params = new URLSearchParams(window.location.search);
@@ -21,7 +22,7 @@ async function loadGame() {
             throw new Error("Failed to load games.json (${response.status})");
         }
 
-        const games = await response.json();
+        games = await response.json();
         game = games.find((item) => item.id == gameId);
 
         if (!game) {
@@ -199,6 +200,7 @@ function updateLikes(likeCount, dislikeCount, likeImage, dislikeImage, game) {
     dislikeCount.innerText = game.dislikeCount;
     likeImage.src = liked ? "assets/green-like.svg" : "assets/like.svg";
     dislikeImage.src = liked == false ? "assets/red-like.svg" : "assets/like.svg";
+    creatorLikes.innerHTML = liked ? creator_likes+1 : creator_likes;
 }
 
 initPage();
