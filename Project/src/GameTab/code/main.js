@@ -1,5 +1,6 @@
 
 let liked = null;
+
 let comments = null;
 let creator = null;
 
@@ -29,6 +30,7 @@ async function loadGame() {
         }
 
         creator = await getUser(game.creator_id);
+        comments = game.comments;
     } catch (err) {
         console.error("Couldnt Load Game Data!");
     }
@@ -169,8 +171,6 @@ async function initPage() {
     setGame(game);
 
 
-
-    comments = game.comments;
     if (!comments) {
         console.log("Failed To Load Comments!");
         return;

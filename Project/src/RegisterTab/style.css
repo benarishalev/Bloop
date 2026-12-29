@@ -96,3 +96,14 @@ body {
 @view-transition {
     navigation: auto;
 }
+
+
+
+.error-text {
+    position: absolute;
+    bottom: 100px;
+    color: red;
+    margin: 0;
+    min-height: 1.4em;
+    line-height: 1.4em;
+}

@@ -68,6 +68,13 @@ body {
     border-radius: 16px;
     background-color: white;
 }
+
+.top-bar h1 {
+    margin: 0;
+    position: absolute;
+    padding-right: 85%;
+}
+
 .search-bar {
     position: relative;
     display: inline-flex;

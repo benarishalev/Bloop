@@ -2,6 +2,7 @@
     {
         "id": 0,
         "name": "shalom",
+        "password": "12345",
         "bio": "My Name is shalom yesss!",
         "likes": 123,
         "followers": 12,
@@ -10,6 +11,7 @@
     {
         "id": 1,
         "name": "Someone",
+        "password": "54321",
         "bio": "Something written in the bio :)",
         "likes": 123,
         "followers": 12,
