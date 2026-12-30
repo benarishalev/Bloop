@@ -1,0 +1,41 @@
+
+
+.profile-bar {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    margin-top: 30px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    min-height: 50px;
+    width: 100%;
+}
+
+.profile-bar .username{
+    padding: 10px;
+}
+
+.profile-bar .settings-button {
+    border: 0px;
+    background: linear-gradient(180deg, rgb(96, 165, 250), rgb(60, 160, 255));
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    color: white;
+    font-family: inherit;
+    min-height: 40px;
+    border-radius: 10px;
+    transition: 0.2s ease;
+    user-select: none;
+    cursor: pointer;
+    margin: 10px;
+}
+
+.profile-bar .settings-button:hover {
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+}
+
+.profile-bar .settings-button:active {
+    transform: scale(0.95);
+}
