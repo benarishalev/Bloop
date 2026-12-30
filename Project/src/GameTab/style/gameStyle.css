@@ -30,6 +30,9 @@
     gap: 10px;
     padding-block: 10px;
 }
+.details h1 {
+    padding-left: 10px;
+}
 .description {
     display: flex;
     justify-content: center;
@@ -63,6 +66,9 @@
 
     user-select: none;
     font-family: inherit;
+
+    max-height: 50px;
+    margin-right: 10px;
 }
 .like-button img {
     position: relative;

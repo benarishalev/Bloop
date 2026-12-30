@@ -27,6 +27,8 @@
 
 .creator-info h3 {
     margin: 0;
+    padding-inline: 10px;
+    text-align: center;
 }
 
 .creator-stats {

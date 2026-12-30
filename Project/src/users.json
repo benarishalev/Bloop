@@ -14,5 +14,45 @@
         "bio": "Something written in the bio :)",
         "followers": 12,
         "plays": 20
+    },
+    {
+        "id": 2,
+        "name": "MayaRun",
+        "password": "qwerty123",
+        "bio": "Speedrunner, gravity fan, and occasional level maker.",
+        "followers": 34,
+        "plays": 87
+    },
+    {
+        "id": 3,
+        "name": "OrbitZero",
+        "password": "pass987",
+        "bio": "Making arcade shooters and spooky maze games.",
+        "followers": 58,
+        "plays": 143
+    },
+    {
+        "id": 4,
+        "name": "ChefPixel",
+        "password": "cook456",
+        "bio": "Chaotic kitchens and cozy tower stackers.",
+        "followers": 27,
+        "plays": 64
+    },
+    {
+        "id": 5,
+        "name": "NoaDev",
+        "password": "devpass1",
+        "bio": "Testing weird mechanics and breaking high scores.",
+        "followers": 9,
+        "plays": 51
+    },
+    {
+        "id": 6,
+        "name": "LiamK",
+        "password": "liampass",
+        "bio": "Here for the comments and close calls.",
+        "followers": 4,
+        "plays": 19
     }
 ]

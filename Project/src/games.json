@@ -12,5 +12,121 @@
             {"user_id": 1, "stars": 4, "comment": "This is Amazing!!"},
             {"user_id": 0, "stars": 3, "comment": "I dont think this game is that good, i have played so many games and this is avg!"}
         ]
+    },
+    {
+        "id": "neon-drift",
+        "title": "Neon Drift",
+        "creator_id": 0,
+        "short_description": "Slide through cyber streets at midnight.",
+        "description": "Take control of a turbo-charged street racer and chain endless drifts through rain-soaked neon alleys. Timing your boost right out of every hairpin turn keeps your multiplier climbing, while tight traffic patterns keep your eyes glued to the road ahead.",
+        "likeCount": 248,
+        "dislikeCount": 19,
+        "comments": [
+            {"user_id": 2, "stars": 5, "comment": "The drift physics feel so smooth!"},
+            {"user_id": 3, "stars": 4, "comment": "Love the soundtrack, wish there were more tracks."}
+        ]
+    },
+    {
+        "id": "pixel-dungeon-run",
+        "title": "Pixel Dungeon Run",
+        "creator_id": 1,
+        "short_description": "Fast-paced roguelike dungeon crawler.",
+        "description": "Descend through procedurally generated floors packed with traps, slimes, and hidden treasure rooms. Every run gives you a new combo of swords, spells, and relics, so no two escapes ever play the same way.",
+        "likeCount": 412,
+        "dislikeCount": 27,
+        "comments": [
+            {"user_id": 0, "stars": 5, "comment": "Played this for three hours straight without noticing."},
+            {"user_id": 4, "stars": 4, "comment": "Super fun, though floor 5 is brutal."}
+        ]
+    },
+    {
+        "id": "sky-island-builder",
+        "title": "Sky Island Builder",
+        "creator_id": 1,
+        "short_description": "Build a floating village above the clouds.",
+        "description": "Start with a single floating rock and expand it into a thriving sky-high town. Connect islands with wooden bridges, harvest wind energy, and attract quirky travelers who unlock new buildings and decorations.",
+        "likeCount": 189,
+        "dislikeCount": 8,
+        "comments": [
+            {"user_id": 2, "stars": 5, "comment": "Such a cozy game to relax with."},
+            {"user_id": 1, "stars": 5, "comment": "Thanks for all the feedback! Bridge update coming soon."}
+        ]
+    },
+    {
+        "id": "gravity-flip",
+        "title": "Gravity Flip",
+        "creator_id": 2,
+        "short_description": "One-button platformer where up is down.",
+        "description": "Flip gravity on the fly to dodge spikes, cross laser grids, and race against a shrinking wall of light. Simple one-button controls make it easy to learn, while late-game levels will seriously test your reaction speed.",
+        "likeCount": 315,
+        "dislikeCount": 41,
+        "comments": [
+            {"user_id": 3, "stars": 4, "comment": "Addictive and frustrating in the best way."},
+            {"user_id": 0, "stars": 2, "comment": "Hitboxes on the ceiling spikes feel a bit unfair."}
+        ]
+    },
+    {
+        "id": "farm-dash",
+        "title": "Farm Dash",
+        "creator_id": 2,
+        "short_description": "Harvest crops before the storm hits.",
+        "description": "Race against changing weather to plant, water, and harvest as many crops as possible before sunset. Upgrade your tractor, unlock faster sprinklers, and compete for the biggest harvest streak on the leaderboard.",
+        "likeCount": 94,
+        "dislikeCount": 15,
+        "comments": [
+            {"user_id": 4, "stars": 3, "comment": "Cute concept, gets a little repetitive after a while."}
+        ]
+    },
+    {
+        "id": "star-fleet-arena",
+        "title": "Star Fleet Arena",
+        "creator_id": 3,
+        "short_description": "Top-down space shooter with waves of drones.",
+        "description": "Pilot an agile interceptor through asteroid fields while fighting off escalating waves of enemy drones and dreadnought bosses. Collect scrap mid-battle to upgrade your lasers, shields, and dash thrusters on the fly.",
+        "likeCount": 520,
+        "dislikeCount": 22,
+        "comments": [
+            {"user_id": 1, "stars": 5, "comment": "Best space shooter on this site by far!"},
+            {"user_id": 2, "stars": 5, "comment": "Boss fights are intense."},
+            {"user_id": 4, "stars": 4, "comment": "Would love a co-op mode."}
+        ]
+    },
+    {
+        "id": "echo-maze",
+        "title": "Echo Maze",
+        "creator_id": 3,
+        "short_description": "Navigate a dark labyrinth using sound pulses.",
+        "description": "You are trapped in a pitch-black maze where every ping briefly reveals the walls around you. Listen closely, remember your path, and stay quiet when the stalkers start hunting for your echoes.",
+        "likeCount": 276,
+        "dislikeCount": 14,
+        "comments": [
+            {"user_id": 0, "stars": 5, "comment": "Actually made me jump a few times. Great atmosphere."}
+        ]
+    },
+    {
+        "id": "kitchen-chaos",
+        "title": "Kitchen Chaos",
+        "creator_id": 4,
+        "short_description": "Serve orders fast before the line explodes.",
+        "description": "Chop, grill, plate, and dash across a cramped kitchen as orders pile up faster and faster. Keep the burners from catching fire, prioritize VIP tickets, and hit your shift quota to unlock new recipes.",
+        "likeCount": 364,
+        "dislikeCount": 31,
+        "comments": [
+            {"user_id": 1, "stars": 4, "comment": "Super chaotic and fun!"},
+            {"user_id": 3, "stars": 3, "comment": "Controls feel a tiny bit slippery near the sink."}
+        ]
+    },
+    {
+        "id": "block-tower-zen",
+        "title": "Block Tower Zen",
+        "creator_id": 4,
+        "short_description": "Stack falling blocks as high as you can.",
+        "description": "A minimalist stacking game focused on timing and balance. Drop each moving slab right on top of the last to keep your tower wide and tall—miss by a little and the overhang slices right off.",
+        "likeCount": 142,
+        "dislikeCount": 6,
+        "comments": [
+            {"user_id": 2, "stars": 5, "comment": "Perfect quick game to play during a break."},
+            {"user_id": 0, "stars": 4, "comment": "Clean design and zero clutter."}
+        ]
     }
 ]

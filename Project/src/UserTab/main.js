@@ -5,6 +5,9 @@ let owned_games = [];
 let followed = false;
 let likes = 0;
 
+const PLACEHOLDER_THUMBNAIL = "../MainTab/assets/placeholder.png";
+const BASE_GAME_URL = "http://127.0.0.1:5500/Project/src/GameTab/main.html";
+
 async function getUser(user_id) {
     try {
         const response = await fetch("../users.json");
@@ -45,11 +48,7 @@ function getLikes() {
 }
 
 
-async function setPage() {
-    await loadAll();
-
-    getLikes();
-
+async function setInfoSection() {
     const username = document.getElementById("username");
     const bio = document.getElementById("bio");
     const creatorFollowers = document.getElementById("followers");
@@ -72,6 +71,46 @@ async function setPage() {
         creatorFollowers.innerHTML = user.followers;
         followButton.classList.toggle("is-following", followed);
     });
+}
+
+async function setGamesSection() {
+    const fragment = document.createDocumentFragment();
+
+    const grid = document.getElementById("game-grid");
+
+    for (const game of owned_games) {
+        fragment.appendChild(createGameCard(game));
+    }
+
+    grid.replaceChildren(fragment);
+}
+
+
+function createGameCard(game) {
+    const card = document.createElement("article");
+    card.className = "card";
+    card.dataset.gameId = game.id;
+
+    const img = document.createElement("img");
+    img.src = PLACEHOLDER_THUMBNAIL;
+    img.loading = "lazy";
+
+    card.append(img);
+
+    card.addEventListener("click", () => {
+        window.location.href = BASE_GAME_URL + "?id=" + game.id;
+    });
+    
+    return card;
+}
+
+async function setPage() {
+    await loadAll();
+
+    getLikes();
+
+    await setInfoSection();
+    await setGamesSection();
 }
 
 setPage();
