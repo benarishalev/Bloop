@@ -6,6 +6,9 @@ body {
 }
 
 body {
+    align-items: start;
+    gap: 24px;
+    padding-inline: 24px;
     font-family: ui-rounded, "Arial Rounded MT Bold", "Century Gothic", "Segoe UI", Verdana, sans-serif;
     background: linear-gradient(135deg, rgb(5, 106, 160), rgb(128, 128, 128));
     background-attachment: fixed;

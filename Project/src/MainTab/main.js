@@ -5,23 +5,6 @@ const BASE_GAME_URL = "http://127.0.0.1:5500/Project/src/GameTab/main.html";
 
 let user = null;
 
-async function loadGames() {
-    let games = null;
-
-    try {
-        const response = await fetch("../games.json");
-        if (!response.ok) {
-            throw new Error("Failed to load games.json (${response.status})");
-        }
-
-        games = await response.json();
-    } catch (err) {
-        console.error("Couldnt Load Games!");
-    }
-
-    return games;
-}
-
 function createGameCard(game) {
     const card = document.createElement("article");
     card.className = "card";
@@ -57,30 +40,6 @@ document.addEventListener("DOMContentLoaded", () => {
     setGames();
 });
 
-
-
-async function getUser(id) {
-    let user = null;
-
-    try {
-        const response = await fetch("../users.json");
-        if (!response.ok) {
-            throw new Error("Failed to load users.json (${response.status})");
-        }
-
-        const users = await response.json();
-        user = users.find((item) => item.id == id);
-
-        if (!user) {
-            console.log("No User Found!");
-            return;
-        }
-    } catch (err) {
-        console.error("Couldnt Load User Data!");
-    }
-
-    return user;
-}
 
 async function loadUser() {
     const username = document.getElementById("username");

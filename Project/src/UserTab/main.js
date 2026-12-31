@@ -8,28 +8,9 @@ let likes = 0;
 const PLACEHOLDER_THUMBNAIL = "../MainTab/assets/placeholder.png";
 const BASE_GAME_URL = "http://127.0.0.1:5500/Project/src/GameTab/main.html";
 
-async function getUser(user_id) {
-    try {
-        const response = await fetch("../users.json");
-        const users = await response.json();
-        return users.find((item) => item.id == user_id);
-    } catch (err) {
-        console.error(err);
-    }
-}
-
-async function loadGames(user_id) {
-    try {
-        const response = await fetch("../games.json");
-        const games = await response.json();
-        for (let game of games) {
-            if (game.creator_id == user_id) {
-                owned_games.push(game);
-            }
-        }
-    } catch (err) {
-        console.error(err);
-    }
+let user_id = sessionStorage.getItem("userId");
+if (!user_id) {
+    user_id = -1;
 }
 
 async function loadAll() {
@@ -37,7 +18,7 @@ async function loadAll() {
     const user_id = params.get("id");
 
     user = await getUser(user_id);
-    await loadGames(user_id);
+    await loadUserGames(user_id);
 }
 
 
@@ -49,7 +30,7 @@ function getLikes() {
 
 
 async function setInfoSection() {
-    const username = document.getElementById("username");
+    const username = document.getElementById("username-info");
     const bio = document.getElementById("bio");
     const creatorFollowers = document.getElementById("followers");
     const creatorGames = document.getElementById("games");
@@ -111,6 +92,8 @@ async function setPage() {
 
     await setInfoSection();
     await setGamesSection();
+
+    setTopBarUsername(user_id);
 }
 
 setPage();

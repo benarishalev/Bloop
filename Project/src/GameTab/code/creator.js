@@ -4,7 +4,7 @@ let creator_likes = 0;
 
 let creatorLikes = null;
 
-async function setCreator(creator) {
+async function setCreator(creator, games) {
     const creatorName = document.getElementById("creator-name");
     creatorLikes = document.getElementById("creator-likes");
     const creatorFollowers = document.getElementById("creator-followers");
@@ -12,7 +12,7 @@ async function setCreator(creator) {
     const creatorBio = document.getElementById("creator-bio");
     const followButton = document.getElementById("follow-button");
 
-    loadLikes(creator.id);
+    loadLikes(creator.id, games);
 
     creatorName.innerHTML = creator.name;
     creatorLikes.innerHTML = creator_likes;
@@ -35,7 +35,7 @@ async function setCreator(creator) {
 }
 
 
-function loadLikes(user_id) {
+function loadLikes(user_id, games) {
     if (!games) console.log("Games not loaded!");
     for (let game of games) {
         if (game.creator_id == user_id) {

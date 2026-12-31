@@ -3,14 +3,21 @@
         <link rel="stylesheet" href="style/style.css">
         <link rel="stylesheet" href="style/infoStyle.css">
         <link rel="stylesheet" href="style/gamesStyle.css">
+
+        <link rel="stylesheet" href="../topBar/style/style.css">
     </head>
 
     <body>
+        <div class="profile-bar">
+            <h1 class="username" id="username">Username</h1>
+            <button class="settings-button" id="settings-button">Settings</button>
+        </div>
+
         <div class="container">
 
             <section class="info-section">
                 <div class="name-bio">
-                    <h1 id="username"></h1>
+                    <h1 id="username-info"></h1>
                     <h3 id="bio"></h3>
                 </div>
 
@@ -42,6 +49,8 @@
 
         </div>
 
+        <script src="../Helpers/grab.js"></script>
+        <script src="../topBar/code/main.js"></script>
         <script src="main.js"></script>
     </body>
 </html>
