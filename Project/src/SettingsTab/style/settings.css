@@ -1,0 +1,112 @@
+
+
+
+.settings-container {
+    display: flex;
+    flex-direction: row;
+    margin-top: 30px;
+    width: 100%;
+    gap: 10px;
+}
+
+.settings-options {
+    display: flex;
+    flex-direction: column;
+    width: 200px;
+    margin-top: 30px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    width: 15%;
+}
+
+.option {
+    margin: 10px;
+    border-radius: 15px;
+    transition: 0.1s ease;
+    cursor: pointer;
+}
+
+.option h1 {
+    margin: 10px;
+    text-align: center;
+}
+
+.option:hover {
+    background-color: rgba(0, 0, 0, 0.1);
+}
+
+
+.settings-section {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    margin-top: 30px;
+    gap: 10px;
+}
+.settings {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    width: 100%;
+    padding-left: 10px;
+}
+
+.settings h1 {
+    align-self: center;
+}
+
+.setting {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px;
+    border-radius: 15px;
+    transition: 0.1s ease;
+}
+
+.setting:hover {
+    background-color: rgba(0, 0, 0, 0.1);
+}
+
+.setting h1 {
+    margin: 10px;
+}
+
+.setting-input {
+    max-height: 50px;
+    margin-right: 10px;
+
+    width: 600px;
+    font-family: inherit;
+    font-size: 25px;
+    border: transparent;
+    border-radius: 10px;
+    outline: none;
+    background-color: transparent;
+    padding-left: 10px;
+    padding-top: 8px 12px;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.2);
+}
+
+.setting-textarea {
+    field-sizing: content;
+    margin: 10px;
+
+    width: 600px;
+    font-family: inherit;
+    font-size: 25px;
+    border: transparent;
+    border-radius: 10px;
+    outline: none;
+    background-color: transparent;
+    padding-left: 10px;
+    padding-top: 8px 12px;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.2);
+
+    overflow: hidden;
+    resize: none;
+}

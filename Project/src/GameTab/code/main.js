@@ -74,7 +74,7 @@ async function initPage() {
     setGame(game);
     setComments(game.comments);
     setCreator(await getUser(game.creator_id), games);
-    setTopBarUsername(user_id);
+    setTopBar(user_id);
 }
 
 function updateLikes(likeCount, dislikeCount, likeImage, dislikeImage, game) {

@@ -93,7 +93,7 @@ async function setPage() {
     await setInfoSection();
     await setGamesSection();
 
-    setTopBarUsername(user_id);
+    setTopBar(user_id);
 }
 
 setPage();

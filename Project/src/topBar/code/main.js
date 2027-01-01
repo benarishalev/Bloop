@@ -6,3 +6,16 @@ async function setTopBarUsername(user_id) {
 
     username.innerHTML = user.name;
 }
+
+async function setSettingsButton() {
+    const button = document.getElementById("settings-button");
+
+    button.addEventListener("click", () => {
+        window.location.href = "../SettingsTab/main.html";
+    });
+}
+
+async function setTopBar(user_id) {
+    await setTopBarUsername(user_id);
+    await setSettingsButton();
+}
