@@ -47,7 +47,7 @@
                     <h1 id="game-title"></h1>
                 </div>
 
-                <canvas id="game-canvas" class="game-canvas"></canvas>
+                <canvas id="game-canvas" class="game-canvas" width="1920" height="1080" tabindex="0"></canvas>
 
                 <div class="details">
                     <h1 id="short-description"></h1>
@@ -90,11 +90,17 @@
                 </div>
             </section>
         </div>
+
+
+        <button id="Start-Button">Start Game</button>
         
         <script src="../Helpers/grab.js"></script>
         <script src="../topBar/code/main.js"></script>
         <script src="code/creator.js"></script>
         <script src="code/main.js"></script>
         <script src="code/comment.js"></script>
+
+        <script src="Compiler/LanguageCompiled/wasm-java.wasm-runtime.js"></script>
+        <script type="module" src="Compiler/main.js"></script>
     </body>
 </html>
